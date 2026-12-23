@@ -12,7 +12,7 @@
 - 👩‍💻 All of my projects are available at 👉 [github.com/dev-khodeja](https://github.com/dev-khodeja)
 - 💬 Ask me about **Machine Learning, TensorFlow, PyTorch, scikit-learn, OpenCV, React, Node.js, Express.js, MongoDB, REST APIs & ML model integration**
 - 📫 How to reach me **khodejaaktar713@gmail.com**
-- ⚡ Fun fact: **I love turning ideas into real web applications & solving UI/UX problems**
+- ⚡ Fun fact: **I love training ML models and bringing them to life with MERN web apps**
 
 ---
 
